@@ -6,7 +6,7 @@
 [![Quickdraw Guide](https://img.shields.io/badge/Guide-Quickdraw-informational?style=for-the-badge&logo=github)](https://github.com/sahil-me/quickdraw-badge)
 
 <p align="left">
-  <img src="https://img.shields.io/badge/version-28.11.2026-brightgreen" alt="version: 28.11.2026" /> &nbsp;
+  <img src="https://img.shields.io/badge/version-09.12.2026-brightgreen" alt="version: 09.12.2026" /> &nbsp;
   <a href="https://github.com/sahil-me">
     <img src="https://img.shields.io/github/followers/sahil-me?label=Follow&style=social" alt="GitHub sahil-me" />
   </a>
