@@ -34,7 +34,7 @@
 <p align="center"><img src="https://github-readme-stats-api-gules.vercel.app/api/top-langs/?username=Sahil-me&layout=compact&hide=TSQL&theme=chartreuse-dark" /></p>
 <p align="center"><img src="https://github-readme-stats-api-gules.vercel.app/api?username=Sahil-me&count_private=true&show_icons=true&theme=chartreuse-dark&include_all_commits=true" /></p>
 <p align="center" ><img src="https://github-readme-streak-stats.herokuapp.com/?user=Sahil-me&theme=chartreuse-dark"></p>
-<p align="center"><img src="https://github-readme-activity-graphKayan.vercel.app/graph?username=Sahil-me&theme=chartreuse-dark" /></p>
+<p align="center"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sahil-me&theme=chartreuse-dark&area=true&hide_border=true" /></p>
 <br>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=55&duration=4994&pause=992&center=true&vCenter=true&width=1800&lines=💼+Projects)](https://git.io/typing-svg)
