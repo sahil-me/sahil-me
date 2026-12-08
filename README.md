@@ -68,6 +68,7 @@
 [![LangChain Flutter App](https://img.shields.io/badge/LAB-LANGCHAIN%20FLUTTER%20APP-34A853?style=for-the-badge&logo=google)](https://github.com/sahil-me/langchain-flutter-app)
 [![Zoo Guide Agent](https://img.shields.io/badge/LAB-ZOO%20GUIDE%20AGENT-34A853?style=for-the-badge&logo=google)](https://github.com/sahil-me/zoo-guide-agent)
 [![Transcript Summarizer Agent](https://img.shields.io/badge/LAB-TRANSCRIPT%20SUMMARIZER%20AGENT-34A853?style=for-the-badge&logo=google)](https://github.com/sahil-me/transcript-summarizer-agent)
+[![Agentic Pitch Generator](https://img.shields.io/badge/LAB-AGENTIC%20PITCH%20GENERATOR-34A853?style=for-the-badge&logo=google)](https://github.com/sahil-me/agentic-pitch-generator)
 
 ---
 
